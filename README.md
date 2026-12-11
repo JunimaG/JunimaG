@@ -33,11 +33,5 @@ Bienvenido a mi repositorio personal. Este espacio funciona como mi carta de pre
 
 ---
 
-## 📌 Proyectos destacados
-- 🔧 *Próximamente agregaré mis proyectos más importantes aquí.*  
-- 🧪 Estoy construyendo mi portafolio combinando programación, física y electrónica.
-
----
-
 ## ⭐ Gracias por visitar mi perfil
 Si te interesa lo que hago, ¡no dudes en seguirme o ver mis repositorios!
