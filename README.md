@@ -24,3 +24,24 @@ Bienvenido a mi repositorio personal. Este espacio funciona como mi carta de pre
 
 ## Gracias por visitar mi perfil
 Si te interesa lo que hago, ¡no dudes en seguirme o ver mis repositorios!
+
+from statistics import fmean
+
+
+def summarize_readings(values: list[float]) -> dict[str, float]:
+    if not values:
+        raise ValueError("La lista de lecturas no puede estar vacía.")
+    if any(not isinstance(v, (int, float)) or isinstance(v, bool) for v in values):
+        raise TypeError("Todos los valores deben ser numéricos.")
+
+    clean = [float(v) for v in values]
+    return {
+        "min": min(clean),
+        "max": max(clean),
+        "mean": fmean(clean),
+    }
+
+
+if __name__ == "__main__":
+    data = [22.4, 23.1, 21.8, 22.9]
+    print(summarize_readings(data))
