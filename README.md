@@ -13,8 +13,6 @@ Bienvenido a mi repositorio personal. Este espacio funciona como mi carta de pre
 - **C++**  
 - **Arduino**  
 - **Markdown**  
-- **GitHub**
-- **LinkedIn**
 
 ## Áreas de interés
 - Programación y automatización  
